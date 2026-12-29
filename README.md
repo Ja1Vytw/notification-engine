@@ -17,10 +17,3 @@ Receber eventos de sistemas internos, consultar preferências e regras de canal,
 ## Status
 
 não iniciado
-
-## Ordem de implementação
-
-1. `distributed-rate-limiter`
-2. `notification-engine` (este projeto)
-3. `payment-saga-ledger`
-4. `reconciliation-system`
